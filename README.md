@@ -1,4 +1,4 @@
-# Hi, I'm Ziad Elsayed Atiya 👋
+# Hi, I'm Ziad Elsayed Attya 👋
 
 ### Software Testing Trainee at NTI | Manual Testing | API Testing | Database Testing | Automation Testing
 
