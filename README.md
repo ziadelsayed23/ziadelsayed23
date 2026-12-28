@@ -13,16 +13,28 @@ I'm a Computer Science graduate (2024) and Software Testing Trainee at the Natio
 - 🤖 Developing my automation testing skills with Java and Selenium WebDriver.
 - 📌 Interested in QA practices, problem-solving, and continuous improvement.
 
-## Skills & Tools
+## 🛠️ Tools & Technologies
 
-| Area | Skills & Tools |
-|---|---|
-| Manual Testing | Test scenarios, test cases, test execution, exploratory testing |
-| Defect Management | Bug reporting, defect lifecycle, Jira |
-| API Testing | Postman, HTTP methods, request/response validation |
-| Database Testing | SQL, MySQL, CRUD operations, data validation, PK/FK constraints |
-| Automation Testing | Java, Selenium WebDriver, TestNG (learning and practice) |
-| Workflow | Git, GitHub, Agile/Scrum fundamentals |
+### Automation
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-Learning-DC524A?style=for-the-badge)
+
+### Manual Testing & Management
+![Manual Testing](https://img.shields.io/badge/Manual%20Testing-2D9CDB?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+### API Testing
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![API Testing](https://img.shields.io/badge/API%20Testing-Basics-6DB33F?style=for-the-badge)
+
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+### Development & Version Control
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Projects
 
